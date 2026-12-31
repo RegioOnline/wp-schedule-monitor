@@ -1,0 +1,475 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 Egbert van den Bosch
+# This file is distributed under the same license as the WP Schedule Monitor
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Schedule Monitor 1.0.1\n"
+"Report-Msgid-Bugs-To: communicatie@regioonline.nl\n"
+"POT-Creation-Date: 2026-09-13 12:00+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: wp-schedule-monitor.php:589
+msgid "A recovery result could not be written to the log."
+msgstr ""
+
+#: wp-schedule-monitor.php:692
+msgid "Active"
+msgstr ""
+
+#: wp-schedule-monitor.php:948
+msgid "All"
+msgstr ""
+
+#: wp-schedule-monitor.php:679
+msgid "An internal error or failed recovery was recorded during the last check."
+msgstr ""
+
+#: wp-schedule-monitor.php:535
+msgid "An unexpected internal error interrupted the recovery attempt."
+msgstr ""
+
+#: wp-schedule-monitor.php:405
+msgid "Another check is still running."
+msgstr ""
+
+#: wp-schedule-monitor.php:942
+msgid "Are you sure you want to clear the recovery log?"
+msgstr ""
+
+#: wp-schedule-monitor.php:906
+msgid "Automatic monitoring"
+msgstr ""
+
+#: wp-schedule-monitor.php:670
+msgid "Automatic monitoring is disabled"
+msgstr ""
+
+#: wp-schedule-monitor.php:401
+msgid "Automatic monitoring is disabled."
+msgstr ""
+
+#: wp-schedule-monitor.php:987
+msgid "Available"
+msgstr ""
+
+#: wp-schedule-monitor.php:923
+msgid "Check and recover now"
+msgstr ""
+
+#: wp-schedule-monitor.php:882
+#, php-format
+msgid ""
+"Check completed. Found: %1$d. Published: %2$d. Failed: %3$d. Skipped: "
+"%4$d."
+msgstr ""
+
+#: wp-schedule-monitor.php:942
+msgid "Clear log"
+msgstr ""
+
+#: wp-schedule-monitor.php:986
+msgid "Cron event"
+msgstr ""
+
+#: wp-schedule-monitor.php:911
+msgid ""
+"Deactivation does not remove stored data. This option only applies when "
+"the plugin is deleted."
+msgstr ""
+
+#: wp-schedule-monitor.php:988
+msgid "Default WordPress object cache"
+msgstr ""
+
+#: wp-schedule-monitor.php:958
+msgid "Details"
+msgstr ""
+
+#: wp-schedule-monitor.php:958
+msgid "Detected"
+msgstr ""
+
+#: wp-schedule-monitor.php:979
+msgid "Diagnostics"
+msgstr ""
+
+#: wp-schedule-monitor.php:937
+msgid "Download CSV"
+msgstr ""
+
+#: wp-schedule-monitor.php:1003
+msgid "Email:"
+msgstr ""
+
+#: wp-schedule-monitor.php:670
+msgid "Enable automatic monitoring in the settings below."
+msgstr ""
+
+#: wp-schedule-monitor.php:906
+msgid "Enable monitoring and recovery"
+msgstr ""
+
+#: wp-schedule-monitor.php:177
+msgid "Every five minutes"
+msgstr ""
+
+#: wp-schedule-monitor.php:988
+msgid "External object cache active"
+msgstr ""
+
+#: wp-schedule-monitor.php:731 wp-schedule-monitor.php:968
+msgid "Failed"
+msgstr ""
+
+#: wp-schedule-monitor.php:950
+#, php-format, python-format
+msgid "Failed (%d)"
+msgstr ""
+
+#: wp-schedule-monitor.php:849
+msgid "Failed:"
+msgstr ""
+
+#: wp-schedule-monitor.php:1002
+msgid ""
+"For a bug report, include the plugin version, WordPress version, PHP "
+"version, site timezone and the relevant log entry."
+msgstr ""
+
+#. translators: 1: found, 2: published, 3: failed, 4: skipped.
+#: wp-schedule-monitor.php:429
+#, php-format
+msgid "Found: %1$d. Published: %2$d. Failed: %3$d. Skipped: %4$d."
+msgstr ""
+
+#: wp-schedule-monitor.php:909
+msgid "Keep log"
+msgstr ""
+
+#: wp-schedule-monitor.php:723
+msgid "Last check"
+msgstr ""
+
+#: wp-schedule-monitor.php:843
+msgid "Last check:"
+msgstr ""
+
+#: wp-schedule-monitor.php:989
+msgid "Last internal error"
+msgstr ""
+
+#: wp-schedule-monitor.php:725
+msgid "Last recovery"
+msgstr ""
+
+#: wp-schedule-monitor.php:844
+msgid "Last recovery:"
+msgstr ""
+
+#: wp-schedule-monitor.php:947
+msgid "Log filters"
+msgstr ""
+
+#: wp-schedule-monitor.php:918
+msgid "Manual check"
+msgstr ""
+
+#: wp-schedule-monitor.php:908
+msgid "Maximum per check"
+msgstr ""
+
+#: wp-schedule-monitor.php:513
+msgid "Missed scheduled post was published automatically."
+msgstr ""
+
+#: wp-schedule-monitor.php:986 wp-schedule-monitor.php:987
+msgid "Missing"
+msgstr ""
+
+#: wp-schedule-monitor.php:686
+msgid "Monitoring appears to have stopped"
+msgstr ""
+
+#: wp-schedule-monitor.php:689
+msgid "Monitoring is delayed"
+msgstr ""
+
+#: wp-schedule-monitor.php:673
+msgid "Monitoring task is missing"
+msgstr ""
+
+#: wp-schedule-monitor.php:874
+msgid "Monitors scheduled WordPress posts and recovers missed publications."
+msgstr ""
+
+#: wp-schedule-monitor.php:724
+msgid "Next check"
+msgstr ""
+
+#: wp-schedule-monitor.php:954
+msgid "No recovery attempts have been recorded for this filter."
+msgstr ""
+
+#: wp-schedule-monitor.php:725 wp-schedule-monitor.php:844
+msgid "No recovery recorded yet"
+msgstr ""
+
+#: wp-schedule-monitor.php:993
+msgid "None recorded"
+msgstr ""
+
+#: wp-schedule-monitor.php:704
+msgid "Not scheduled"
+msgstr ""
+
+#: wp-schedule-monitor.php:699
+msgid "Not yet available"
+msgstr ""
+
+#: wp-schedule-monitor.php:988
+msgid "Object cache"
+msgstr ""
+
+#: wp-schedule-monitor.php:604
+msgid "Old recovery log entries could not be removed."
+msgstr ""
+
+#: wp-schedule-monitor.php:931
+msgid ""
+"Only actual recovery attempts are stored. Routine checks only update the "
+"current status."
+msgstr ""
+
+#: wp-schedule-monitor.php:852
+msgid "Open monitor"
+msgstr ""
+
+#: wp-schedule-monitor.php:984
+msgid "PHP version"
+msgstr ""
+
+#: wp-schedule-monitor.php:982
+msgid "Plugin version"
+msgstr ""
+
+#: wp-schedule-monitor.php:958
+msgid "Post"
+msgstr ""
+
+#. translators: %s: current post status.
+#: wp-schedule-monitor.php:529
+#, php-format, python-format
+msgid "Publishing was attempted, but the post status is still: %s"
+msgstr ""
+
+#: wp-schedule-monitor.php:1001
+msgid "Questions, bugs and suggestions"
+msgstr ""
+
+#: wp-schedule-monitor.php:727 wp-schedule-monitor.php:968
+msgid "Recovered"
+msgstr ""
+
+#: wp-schedule-monitor.php:949
+#, php-format, python-format
+msgid "Recovered (%d)"
+msgstr ""
+
+#: wp-schedule-monitor.php:930
+msgid "Recovery log"
+msgstr ""
+
+#: wp-schedule-monitor.php:987
+msgid "Recovery log table"
+msgstr ""
+
+#: wp-schedule-monitor.php:911
+msgid "Remove on uninstall"
+msgstr ""
+
+#: wp-schedule-monitor.php:911
+msgid "Remove the log table, settings and status when the plugin is deleted."
+msgstr ""
+
+#: wp-schedule-monitor.php:958
+msgid "Result"
+msgstr ""
+
+#: wp-schedule-monitor.php:919
+msgid "Run the same safe check immediately."
+msgstr ""
+
+#: wp-schedule-monitor.php:907
+msgid "Safety margin"
+msgstr ""
+
+#: wp-schedule-monitor.php:913
+msgid "Save settings"
+msgstr ""
+
+#: wp-schedule-monitor.php:366
+msgid "Schedule Monitor"
+msgstr ""
+
+#: wp-schedule-monitor.php:958 wp-schedule-monitor.php:986
+msgid "Scheduled"
+msgstr ""
+
+#: wp-schedule-monitor.php:692
+msgid "Scheduled posts are being monitored."
+msgstr ""
+
+#: wp-schedule-monitor.php:902
+msgid "Settings"
+msgstr ""
+
+#: wp-schedule-monitor.php:910
+msgid "Show the WP Schedule Monitor dashboard widget"
+msgstr ""
+
+#: wp-schedule-monitor.php:985
+msgid "Site timezone"
+msgstr ""
+
+#: wp-schedule-monitor.php:719
+msgid "Status"
+msgstr ""
+
+#: wp-schedule-monitor.php:437
+msgid "The check stopped because of an unexpected internal error."
+msgstr ""
+
+#: wp-schedule-monitor.php:475
+msgid "The database query for missed scheduled posts failed."
+msgstr ""
+
+#: wp-schedule-monitor.php:676
+msgid "The first automatic check has not run yet."
+msgstr ""
+
+#: wp-schedule-monitor.php:679
+msgid "The last check failed"
+msgstr ""
+
+#: wp-schedule-monitor.php:689
+msgid "The last successful check was more than 10 minutes ago."
+msgstr ""
+
+#: wp-schedule-monitor.php:686
+msgid "The last successful check was more than 20 minutes ago."
+msgstr ""
+
+#: wp-schedule-monitor.php:780 wp-schedule-monitor.php:894
+msgid "The recovery log could not be cleared."
+msgstr ""
+
+#: wp-schedule-monitor.php:815 wp-schedule-monitor.php:818
+#: wp-schedule-monitor.php:826
+msgid "The recovery log could not be exported."
+msgstr ""
+
+#: wp-schedule-monitor.php:891
+msgid "The recovery log has been cleared."
+msgstr ""
+
+#: wp-schedule-monitor.php:621 wp-schedule-monitor.php:629
+#: wp-schedule-monitor.php:657 wp-schedule-monitor.php:806
+msgid "The recovery log is currently unavailable."
+msgstr ""
+
+#: wp-schedule-monitor.php:76
+msgid "The recovery log table could not be created."
+msgstr ""
+
+#: wp-schedule-monitor.php:323
+msgid "The recovery log table is unavailable."
+msgstr ""
+
+#: wp-schedule-monitor.php:673
+msgid "The scheduled WordPress task is not registered."
+msgstr ""
+
+#: wp-schedule-monitor.php:1003
+msgid "Version:"
+msgstr ""
+
+#: wp-schedule-monitor.php:676
+msgid "Waiting for the first check"
+msgstr ""
+
+#: wp-schedule-monitor.php:227
+msgid "WordPress could not register the monitoring task."
+msgstr ""
+
+#: wp-schedule-monitor.php:240
+msgid "WordPress could not remove the disabled monitoring task."
+msgstr ""
+
+#: wp-schedule-monitor.php:910
+msgid "WordPress dashboard"
+msgstr ""
+
+#: wp-schedule-monitor.php:983
+msgid "WordPress version"
+msgstr ""
+
+#: wp-schedule-monitor.php:740 wp-schedule-monitor.php:748
+#: wp-schedule-monitor.php:771 wp-schedule-monitor.php:801
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: wp-schedule-monitor.php:909
+msgid "days"
+msgstr ""
+
+#: wp-schedule-monitor.php:907
+msgid "minutes"
+msgstr ""
+
+#: wp-schedule-monitor.php:908
+msgid "posts"
+msgstr ""
+
+#: wp-schedule-monitor.php:1004
+msgid "GitHub Issues:"
+msgstr ""
+
+#: wp-schedule-monitor.php:1004
+msgid "Project page:"
+msgstr ""
+
+msgid "Total recovered"
+msgstr ""
+
+msgid "Total failures"
+msgstr ""
+
+msgid "Total recovered:"
+msgstr ""
+
+msgid "Total failures:"
+msgstr ""
+
+msgid "The minimum retention period is 28 days. The default is 365 days."
+msgstr ""
+
+msgid ""
+"Are you sure you want to clear the recovery log? Lifetime counters will "
+"be retained."
+msgstr ""
+
+msgid ""
+"Lifetime counters are independent of log retention. Total failures also "
+"include internal check failures."
+msgstr ""
+

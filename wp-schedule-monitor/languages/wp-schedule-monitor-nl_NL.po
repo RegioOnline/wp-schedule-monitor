@@ -1,0 +1,523 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Schedule Monitor 1.0.1\n"
+"Report-Msgid-Bugs-To: communicatie@regioonline.nl\n"
+"POT-Creation-Date: 2026-09-02 10:08+0200\n"
+"PO-Revision-Date: 2026-09-13 12:00+0200\n"
+"Last-Translator: Egbert van den Bosch <communicatie@regioonline.nl>\n"
+"Language: nl_NL\n"
+"Language-Team: Dutch\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: wp-schedule-monitor.php:589
+msgid "A recovery result could not be written to the log."
+msgstr "Een herstelresultaat kon niet naar het log worden geschreven."
+
+#: wp-schedule-monitor.php:692
+msgid "Active"
+msgstr "Actief"
+
+#: wp-schedule-monitor.php:948
+msgid "All"
+msgstr "Alles"
+
+#: wp-schedule-monitor.php:679
+msgid "An internal error or failed recovery was recorded during the last check."
+msgstr ""
+"Tijdens de laatste controle is een interne fout of mislukte herstelpoging"
+" geregistreerd."
+
+#: wp-schedule-monitor.php:535
+msgid "An unexpected internal error interrupted the recovery attempt."
+msgstr "Een onverwachte interne fout heeft de herstelpoging onderbroken."
+
+#: wp-schedule-monitor.php:405
+msgid "Another check is still running."
+msgstr "Een andere controle is nog actief."
+
+#: wp-schedule-monitor.php:942
+msgid "Are you sure you want to clear the recovery log?"
+msgstr "Weet je zeker dat je het herstel-log wilt legen?"
+
+#: wp-schedule-monitor.php:906
+msgid "Automatic monitoring"
+msgstr "Automatische controle"
+
+#: wp-schedule-monitor.php:670
+msgid "Automatic monitoring is disabled"
+msgstr "Automatische controle is uitgeschakeld"
+
+#: wp-schedule-monitor.php:401
+msgid "Automatic monitoring is disabled."
+msgstr "Automatische controle is uitgeschakeld."
+
+#: wp-schedule-monitor.php:987
+msgid "Available"
+msgstr "Beschikbaar"
+
+#: wp-schedule-monitor.php:923
+msgid "Check and recover now"
+msgstr "Nu controleren en herstellen"
+
+#: wp-schedule-monitor.php:882
+#, php-format
+msgid ""
+"Check completed. Found: %1$d. Published: %2$d. Failed: %3$d. Skipped: "
+"%4$d."
+msgstr ""
+"Controle uitgevoerd. Gevonden: %1$d. Gepubliceerd: %2$d. Mislukt: %3$d. "
+"Overgeslagen: %4$d."
+
+#: wp-schedule-monitor.php:942
+msgid "Clear log"
+msgstr "Log legen"
+
+#: wp-schedule-monitor.php:986
+msgid "Cron event"
+msgstr "Cron-event"
+
+#: wp-schedule-monitor.php:911
+msgid ""
+"Deactivation does not remove stored data. This option only applies when "
+"the plugin is deleted."
+msgstr ""
+"Deactiveren verwijdert geen opgeslagen gegevens. Deze optie geldt alleen "
+"wanneer de plugin wordt verwijderd."
+
+#: wp-schedule-monitor.php:988
+msgid "Default WordPress object cache"
+msgstr "Standaard WordPress-objectcache"
+
+#: wp-schedule-monitor.php:958
+msgid "Details"
+msgstr "Details"
+
+#: wp-schedule-monitor.php:958
+msgid "Detected"
+msgstr "Gedetecteerd"
+
+#: wp-schedule-monitor.php:979
+msgid "Diagnostics"
+msgstr "Diagnostiek"
+
+#: wp-schedule-monitor.php:937
+msgid "Download CSV"
+msgstr "CSV downloaden"
+
+#: wp-schedule-monitor.php:1003
+msgid "Email:"
+msgstr "E-mail:"
+
+#: wp-schedule-monitor.php:670
+msgid "Enable automatic monitoring in the settings below."
+msgstr "Schakel automatische controle in via de instellingen hieronder."
+
+#: wp-schedule-monitor.php:906
+msgid "Enable monitoring and recovery"
+msgstr "Controle en herstel inschakelen"
+
+#: wp-schedule-monitor.php:177
+msgid "Every five minutes"
+msgstr "Elke vijf minuten"
+
+#: wp-schedule-monitor.php:988
+msgid "External object cache active"
+msgstr "Externe objectcache actief"
+
+#: wp-schedule-monitor.php:731 wp-schedule-monitor.php:968
+msgid "Failed"
+msgstr "Mislukt"
+
+#: wp-schedule-monitor.php:950
+#, php-format, python-format
+msgid "Failed (%d)"
+msgstr "Mislukt (%d)"
+
+#: wp-schedule-monitor.php:849
+msgid "Failed:"
+msgstr "Mislukt:"
+
+#: wp-schedule-monitor.php:1002
+msgid ""
+"For a bug report, include the plugin version, WordPress version, PHP "
+"version, site timezone and the relevant log entry."
+msgstr ""
+"Vermeld bij een bugmelding de pluginversie, WordPress-versie, PHP-versie,"
+" tijdzone van de site en de relevante logregel."
+
+#. translators: 1: found, 2: published, 3: failed, 4: skipped.
+#: wp-schedule-monitor.php:429
+#, php-format
+msgid "Found: %1$d. Published: %2$d. Failed: %3$d. Skipped: %4$d."
+msgstr "Gevonden: %1$d. Gepubliceerd: %2$d. Mislukt: %3$d. Overgeslagen: %4$d."
+
+#: wp-schedule-monitor.php:909
+msgid "Keep log"
+msgstr "Log bewaren"
+
+#: wp-schedule-monitor.php:723
+msgid "Last check"
+msgstr "Laatste controle"
+
+#: wp-schedule-monitor.php:843
+msgid "Last check:"
+msgstr "Laatste controle:"
+
+#: wp-schedule-monitor.php:989
+msgid "Last internal error"
+msgstr "Laatste interne fout"
+
+#: wp-schedule-monitor.php:725
+msgid "Last recovery"
+msgstr "Laatste herstel"
+
+#: wp-schedule-monitor.php:844
+msgid "Last recovery:"
+msgstr "Laatste herstel:"
+
+#: wp-schedule-monitor.php:947
+msgid "Log filters"
+msgstr "Logfilters"
+
+#: wp-schedule-monitor.php:918
+msgid "Manual check"
+msgstr "Handmatige controle"
+
+#: wp-schedule-monitor.php:908
+msgid "Maximum per check"
+msgstr "Maximum per controle"
+
+#: wp-schedule-monitor.php:513
+msgid "Missed scheduled post was published automatically."
+msgstr "Gemiste ingeplande post is automatisch gepubliceerd."
+
+#: wp-schedule-monitor.php:986 wp-schedule-monitor.php:987
+msgid "Missing"
+msgstr "Ontbreekt"
+
+#: wp-schedule-monitor.php:686
+msgid "Monitoring appears to have stopped"
+msgstr "De controle lijkt te zijn gestopt"
+
+#: wp-schedule-monitor.php:689
+msgid "Monitoring is delayed"
+msgstr "De controle is vertraagd"
+
+#: wp-schedule-monitor.php:673
+msgid "Monitoring task is missing"
+msgstr "Cron-taak ontbreekt"
+
+#: wp-schedule-monitor.php:874
+msgid "Monitors scheduled WordPress posts and recovers missed publications."
+msgstr ""
+"Controleert ingeplande WordPress-berichten en herstelt gemiste "
+"publicaties."
+
+#: wp-schedule-monitor.php:724
+msgid "Next check"
+msgstr "Volgende controle"
+
+#: wp-schedule-monitor.php:954
+msgid "No recovery attempts have been recorded for this filter."
+msgstr "Voor dit filter zijn geen herstelpogingen geregistreerd."
+
+#: wp-schedule-monitor.php:725 wp-schedule-monitor.php:844
+msgid "No recovery recorded yet"
+msgstr "Nog geen herstel uitgevoerd"
+
+#: wp-schedule-monitor.php:993
+msgid "None recorded"
+msgstr "Geen fouten geregistreerd"
+
+#: wp-schedule-monitor.php:704
+msgid "Not scheduled"
+msgstr "Niet ingepland"
+
+#: wp-schedule-monitor.php:699
+msgid "Not yet available"
+msgstr "Nog niet beschikbaar"
+
+#: wp-schedule-monitor.php:988
+msgid "Object cache"
+msgstr "Objectcache"
+
+#: wp-schedule-monitor.php:604
+msgid "Old recovery log entries could not be removed."
+msgstr "Oude regels uit het herstel-log konden niet worden verwijderd."
+
+#: wp-schedule-monitor.php:931
+msgid ""
+"Only actual recovery attempts are stored. Routine checks only update the "
+"current status."
+msgstr ""
+"Alleen daadwerkelijke herstelpogingen worden opgeslagen. Normale "
+"controles werken uitsluitend de actuele status bij."
+
+#: wp-schedule-monitor.php:852
+msgid "Open monitor"
+msgstr "Monitor openen"
+
+#: wp-schedule-monitor.php:984
+msgid "PHP version"
+msgstr "PHP-versie"
+
+#: wp-schedule-monitor.php:982
+msgid "Plugin version"
+msgstr "Pluginversie"
+
+#: wp-schedule-monitor.php:958
+msgid "Post"
+msgstr "Bericht"
+
+#. translators: %s: current post status.
+#: wp-schedule-monitor.php:529
+#, php-format, python-format
+msgid "Publishing was attempted, but the post status is still: %s"
+msgstr "Publicatie is uitgevoerd, maar de berichtstatus is nog steeds: %s"
+
+#: wp-schedule-monitor.php:1001
+msgid "Questions, bugs and suggestions"
+msgstr "Vragen, bugs en suggesties"
+
+#: wp-schedule-monitor.php:727 wp-schedule-monitor.php:968
+msgid "Recovered"
+msgstr "Hersteld"
+
+#: wp-schedule-monitor.php:949
+#, php-format, python-format
+msgid "Recovered (%d)"
+msgstr "Hersteld (%d)"
+
+#: wp-schedule-monitor.php:930
+msgid "Recovery log"
+msgstr "Herstel-log"
+
+#: wp-schedule-monitor.php:987
+msgid "Recovery log table"
+msgstr "Tabel voor herstel-log"
+
+#: wp-schedule-monitor.php:911
+msgid "Remove on uninstall"
+msgstr "Verwijderen bij de-installatie"
+
+#: wp-schedule-monitor.php:911
+msgid "Remove the log table, settings and status when the plugin is deleted."
+msgstr ""
+"Verwijder de logtabel, instellingen en status wanneer de plugin wordt "
+"verwijderd."
+
+#: wp-schedule-monitor.php:958
+msgid "Result"
+msgstr "Resultaat"
+
+#: wp-schedule-monitor.php:919
+msgid "Run the same safe check immediately."
+msgstr "Voer dezelfde veilige controle direct uit."
+
+#: wp-schedule-monitor.php:907
+msgid "Safety margin"
+msgstr "Veiligheidsmarge"
+
+#: wp-schedule-monitor.php:913
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+#: wp-schedule-monitor.php:366
+msgid "Schedule Monitor"
+msgstr "Schedule Monitor"
+
+#: wp-schedule-monitor.php:958 wp-schedule-monitor.php:986
+msgid "Scheduled"
+msgstr "Gepland"
+
+#: wp-schedule-monitor.php:692
+msgid "Scheduled posts are being monitored."
+msgstr "Ingeplande berichten worden bewaakt."
+
+#: wp-schedule-monitor.php:902
+msgid "Settings"
+msgstr "Instellingen"
+
+#: wp-schedule-monitor.php:910
+msgid "Show the WP Schedule Monitor dashboard widget"
+msgstr "Toon de WP Schedule Monitor-dashboardwidget"
+
+#: wp-schedule-monitor.php:985
+msgid "Site timezone"
+msgstr "Tijdzone van de site"
+
+#: wp-schedule-monitor.php:719
+msgid "Status"
+msgstr "Status"
+
+#: wp-schedule-monitor.php:437
+msgid "The check stopped because of an unexpected internal error."
+msgstr "De controle is gestopt door een onverwachte interne fout."
+
+#: wp-schedule-monitor.php:475
+msgid "The database query for missed scheduled posts failed."
+msgstr "De databasequery voor gemiste ingeplande berichten is mislukt."
+
+#: wp-schedule-monitor.php:676
+msgid "The first automatic check has not run yet."
+msgstr "De eerste automatische controle is nog niet uitgevoerd."
+
+#: wp-schedule-monitor.php:679
+msgid "The last check failed"
+msgstr "De laatste controle is mislukt"
+
+#: wp-schedule-monitor.php:689
+msgid "The last successful check was more than 10 minutes ago."
+msgstr "De laatste succesvolle controle was meer dan 10 minuten geleden."
+
+#: wp-schedule-monitor.php:686
+msgid "The last successful check was more than 20 minutes ago."
+msgstr "De laatste succesvolle controle was meer dan 20 minuten geleden."
+
+#: wp-schedule-monitor.php:780 wp-schedule-monitor.php:894
+msgid "The recovery log could not be cleared."
+msgstr "Het herstel-log kon niet worden geleegd."
+
+#: wp-schedule-monitor.php:815 wp-schedule-monitor.php:818
+#: wp-schedule-monitor.php:826
+msgid "The recovery log could not be exported."
+msgstr "Het herstel-log kon niet worden geëxporteerd."
+
+#: wp-schedule-monitor.php:891
+msgid "The recovery log has been cleared."
+msgstr "Het herstel-log is geleegd."
+
+#: wp-schedule-monitor.php:621 wp-schedule-monitor.php:629
+#: wp-schedule-monitor.php:657 wp-schedule-monitor.php:806
+msgid "The recovery log is currently unavailable."
+msgstr "Het herstel-log is momenteel niet beschikbaar."
+
+#: wp-schedule-monitor.php:76
+msgid "The recovery log table could not be created."
+msgstr "De tabel voor het herstel-log kon niet worden aangemaakt."
+
+#: wp-schedule-monitor.php:323
+msgid "The recovery log table is unavailable."
+msgstr "De tabel voor het herstel-log is niet beschikbaar."
+
+#: wp-schedule-monitor.php:673
+msgid "The scheduled WordPress task is not registered."
+msgstr "De geplande WordPress-taak is niet geregistreerd."
+
+#: wp-schedule-monitor.php:1003
+msgid "Version:"
+msgstr "Versie:"
+
+#: wp-schedule-monitor.php:676
+msgid "Waiting for the first check"
+msgstr "Wachten op de eerste controle"
+
+#: wp-schedule-monitor.php:227
+msgid "WordPress could not register the monitoring task."
+msgstr "WordPress kon de controletaak niet registreren."
+
+#: wp-schedule-monitor.php:240
+msgid "WordPress could not remove the disabled monitoring task."
+msgstr "WordPress kon de uitgeschakelde controletaak niet verwijderen."
+
+#: wp-schedule-monitor.php:910
+msgid "WordPress dashboard"
+msgstr "WordPress-dashboard"
+
+#: wp-schedule-monitor.php:983
+msgid "WordPress version"
+msgstr "WordPress-versie"
+
+#: wp-schedule-monitor.php:740 wp-schedule-monitor.php:748
+#: wp-schedule-monitor.php:771 wp-schedule-monitor.php:801
+msgid "You do not have permission to perform this action."
+msgstr "Je hebt onvoldoende rechten om deze actie uit te voeren."
+
+#: wp-schedule-monitor.php:909
+msgid "days"
+msgstr "dagen"
+
+#: wp-schedule-monitor.php:907
+msgid "minutes"
+msgstr "minuten"
+
+#: wp-schedule-monitor.php:908
+msgid "posts"
+msgstr "berichten"
+
+#: wp-schedule-monitor.php:1004
+msgid "GitHub Issues:"
+msgstr "GitHub Issues:"
+
+#: wp-schedule-monitor.php:1004
+msgid "Project page:"
+msgstr "Projectpagina:"
+
+msgid "Total recovered"
+msgstr "Totaal hersteld"
+
+msgid "Total failures"
+msgstr "Totaal mislukt"
+
+msgid "Total recovered:"
+msgstr "Totaal hersteld:"
+
+msgid "Total failures:"
+msgstr "Totaal mislukt:"
+
+msgid "The minimum retention period is 28 days. The default is 365 days."
+msgstr "De minimale bewaartermijn is 28 dagen. De standaard is 365 dagen."
+
+msgid ""
+"Are you sure you want to clear the recovery log? Lifetime counters will "
+"be retained."
+msgstr ""
+"Weet je zeker dat je het herstel-log wilt legen? De cumulatieve tellers "
+"blijven behouden."
+
+msgid ""
+"Lifetime counters are independent of log retention. Total failures also "
+"include internal check failures."
+msgstr ""
+"Cumulatieve tellers staan los van de logretentie. Totaal mislukt omvat "
+"ook interne controlefouten."
+
+#~ msgid "How it works"
+#~ msgstr "Werking"
+
+#~ msgid ""
+#~ "WordPress remains responsible for normal "
+#~ "scheduled publishing. WP Schedule Monitor "
+#~ "is only a safety net. It selects"
+#~ " posts that are still marked as "
+#~ "future after their GMT publication time"
+#~ " and the configured safety margin "
+#~ "have passed."
+#~ msgstr ""
+#~ "WordPress blijft verantwoordelijk voor normale"
+#~ " geplande publicaties. WP Schedule Monitor"
+#~ " is uitsluitend een vangnet. De "
+#~ "plugin selecteert alleen berichten die "
+#~ "nog op future staan nadat de "
+#~ "GMT-publicatietijd en de ingestelde "
+#~ "veiligheidsmarge zijn verstreken."
+
+#~ msgid ""
+#~ "Immediately before recovery, the plugin "
+#~ "checks the post status and publication"
+#~ " time again. WordPress then publishes "
+#~ "the post through wp_publish_post(), after "
+#~ "which the final post status is "
+#~ "verified."
+#~ msgstr ""
+#~ "Direct voor herstel controleert de "
+#~ "plugin de berichtstatus en publicatietijd "
+#~ "opnieuw. WordPress publiceert het bericht "
+#~ "daarna via wp_publish_post(), waarna de "
+#~ "definitieve berichtstatus wordt gecontroleerd."
+
